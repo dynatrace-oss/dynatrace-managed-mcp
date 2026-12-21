@@ -1,5 +1,14 @@
 # @dynatrace-oss/dynatrace-managed-mcp
 
+## Unreleased changes
+
+### Dependencies
+
+| Type   | Name | Old                | New                |
+| ------ | ---- | ------------------ | ------------------ |
+| engine | node | 26.12.1            | 26.15.1            |
+| docker | node | 26.12.1-alpine3.23 | 26.15.1-alpine3.24 |
+
 ## 2.0.0
 
 ### Breaking changes
