@@ -1,4 +1,4 @@
-FROM node:26.12.1-alpine3.23 AS build
+FROM node:26.15.1-alpine3.24 AS build
 
 # Set working directory
 WORKDIR /app
@@ -13,7 +13,7 @@ RUN npm ci --ignore-scripts
 RUN npm run build
 
 # RUNTIME STAGE
-FROM node:26.12.1-alpine3.23
+FROM node:26.15.1-alpine3.24
 
 # Set working directory
 WORKDIR /app
